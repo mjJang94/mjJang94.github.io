@@ -15,6 +15,7 @@ export const site = {
   ],
   kindLabel: {
     product: '앱',
+    web: '웹 서비스',
     library: '라이브러리',
     side: '실험',
   } as Record<string, string>,

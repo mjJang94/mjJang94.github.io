@@ -15,7 +15,7 @@ const projects = defineCollection({
     store: z.string().url().optional(),
     // 스토어 링크에 덧붙일 설명. 링크 없이 사정만 적을 때도 사용합니다.
     storeNote: z.string().optional(),
-    kind: z.enum(['product', 'library', 'side']).default('product'),
+    kind: z.enum(['product', 'web', 'library', 'side']).default('product'),
     current: z.boolean().default(false),
     order: z.number().default(99),
     draft: z.boolean().default(false),
